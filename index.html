@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horus University - Innovating the Future</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <img src="logo.png.jpeg" alt="Horus University Logo" class="logo-img">
+            <span>HUE</span>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#colleges">Faculties</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="#flexbox-showcase">Campus Life</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="fade-in-title">Learn. Innovate. Lead.</h1>
+            <p class="fade-in-text">A future-focused university located in New Damietta, Egypt.</p>
+        </div>
+    </section>
+
+    <section id="colleges" class="colleges-section">
+        <h2 class="section-title fade-in-up">Explore Our Faculties</h2>
+
+        <!-- ====== FACULTY VIDEO SECTION ====== -->
+        <div class="faculty-video-section" style="text-align:center; margin-top:30px;">
+            <div class="college-buttons">
+                <button onclick="showFaculty('medicine')">Medicine</button>
+                <button onclick="showFaculty('dentistry')">Dentistry</button>
+                <button onclick="showFaculty('pharmacy')">Pharmacy</button>
+                <button onclick="showFaculty('physiotherapy')">Physiotherapy</button>
+                <button onclick="showFaculty('engineering')">Engineering</button>
+                <button onclick="showFaculty('ai')">Artificial Intelligence</button>
+                <button onclick="showFaculty('arts')">Arts</button>
+                <button onclick="showFaculty('languages')">Al-Alsun</button>
+                <button onclick="showFaculty('business')">Business</button>
+                <button onclick="showFaculty('health')">Health Sciences</button>
+            </div>
+
+            <h3 id="facultyName" style="margin-top:20px;">Select a college to play the video</h3>
+
+            <video id="facultyVideo" width="700" controls>
+                <source id="videoSource" src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="college-cards-grid">
+            <a href="faculties/medicine.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-heartbeat card-icon"></i>
+                <h3>Medicine</h3>
+                <p>Training compassionate medical professionals.</p>
+            </a>
+
+            <a href="faculties/ai.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-robot card-icon"></i>
+                <h3>AI</h3>
+                <p>Pioneering the future of Artificial Intelligence.</p>
+            </a>
+
+            <a href="faculties/engineering.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-hard-hat card-icon"></i>
+                <h3>Engineering</h3>
+                <p>Building solutions for tomorrow's challenges.</p>
+            </a>
+
+            <a href="faculties/healthsciences.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-heartbeat card-icon"></i>
+                <h3>Health Sciences</h3>
+                <p>Advancing community health and well-being.</p>
+            </a>
+
+
+            <a href="faculties/alsun.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-globe-americas card-icon"></i>
+                <h3>Al-Alsun & Translation</h3>
+                <p>Bridging global cultures through language.</p>
+            </a>
+            <a href="faculties/dentistry.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-tooth card-icon"></i>
+                <h3>Dentistry</h3>
+                <p>Excellence in oral and maxillofacial health.</p>
+            </a>
+
+
+            <a href="faculties/business.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-briefcase card-icon"></i>
+                <h3>Business</h3>
+                <p>Developing effective business leaders and entrepreneurs.</p>
+            </a>
+
+
+
+            <a href="faculties/pharmacy.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-pills card-icon"></i>
+                <h3>pharmacy</h3>
+                <p>Research and practice in pharmaceutical sciences.</p>
+            </a>
+
+
+            <a href="faculties/arts.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-palette card-icon"></i>
+                <h3>Arts</h3>
+                <p>Fostering creativity and artistic expression.</p>
+            </a>
+
+
+
+
+            <a href="faculties/physicaltherapy.html" class="college-card fade-in-up" data-delay="0.2">
+                <i class="fas fa-dumbbell card-icon"></i>
+                <h3>physical Therapy</h3>
+                <p>Restoring mobility and quality of life.</p>
+            </a>
+
+
+        </div>
+
+    </section>
+
+    <section id="flexbox-showcase" class="flex-showcase-section fade-in">
+        <h2 class="section-title">The Horus Experience</h2>
+        <div class="flex-container">
+            <div class="flex-item image-item">
+
+                <img src="background.jpeg" alt="Horus University Campus" class="campus-image" width="600" height="600">
+            </div>
+            <div class="flex-item text-item">
+                <h3>State-of-the-Art Facilities</h3>
+                <p>Our modern campus is designed to inspire learning and collaboration. From advanced labs for
+                    Engineering to creative spaces for the Arts, Horus University provides an optimal environment for
+                    every student.</p>
+                <a href="#" class="secondary-button">Explore Campus</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title fade-in-up">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-info-map fade-in-left">
+                <h3>Find Our Location</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <a class="large" href="https://www.google.com/maps/place/Horus+University+-+Egypt+(+HUE+)/@31.4486783,31.6563414,18z/data=!4m14!1m7!3m6!1s0x14f9e3245394446d:0xb47102a7229c4316!2sHorus+University+-+Egypt+(+HUE+)!8m2!3d31.4485891!4d31.6575269!16s%2Fg%2F11h1y6sbly!3m5!1s0x14f9e3245394446d:0xb47102a7229c4316!8m2!3d31.4485891!4d31.6575269!16s%2Fg%2F11h1y6sbly?entry=ttu">New
+                        Damietta City, Damietta Governorate, Egypt</a> </p>
+                <p><i class="fas fa-envelope"> </i> <a class="large" href="Admissions@horus.edu.eg">
+                        admissions@horus.edu.eg</a></p>
+                <div id="api-map-placeholder" class="map-placeholder">
+                    <img src="lacation.jpeg" alt="">
+                </div>
+            </div>
+
+            <form id="contact-form" class="contact-form fade-in-right">
+                <h3>Send Us a Message</h3>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Inquiry</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button form-submit-btn">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Horus University. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/hue.eg/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/HUE_eg" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/school/horusuniversity/posts/" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
